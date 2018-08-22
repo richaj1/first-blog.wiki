@@ -1,0 +1,14 @@
+A universal joint is additionally known as U-joint. Besides, it is also called universal coupling, Cardan joint, and Hooke's joint, etc. it is a mechanical connection between rotating shafts which can be not in parallel, but intersecting. It can allow positive transmission of rotating power at a much larger angle than is permissible with a flexible coupling. And it can transmit torque and motion.
+
+Universal joints can be widely used in every types of power transmission systems. They have a number of applications. They can be used in food processing equipments, replacement for expensive gearboxes, and drives, etc. Besides, they are also frequently applied in connecting power take-off push shafts in off-highway tractors that operate drawn machinery such as rotary grass mowers and feed grinders.If you want to know more about Drive shafts then visit [Cardanshaftmanufacturersinindia](http://cardanshaftmanufacturersinindia.com/)  and [Cardan Shaft Manufacturer in India](http://cardanshaftmanufacturersinindia.com/)
+
+Like a mentioned at the beginning of this article, an universal joint is also can be called Cardan joint or Hooke's joint. Actually, it is the oldest and most common type of u-joint. This joint is quite popular in automotive applications. It can transmit high torque with minimal radial loads relatively. However, in addition, it has some disadvantages. For example, by design these u-joints have difficulty compensating for parallel offset and axial misalignment. Besides, due to its design, a good lubricated Cardan u-joint will require periodic maintenance, and may leak lubricant.
+
+Universal joints can be assigned to one of three classes: non constant velocity U-joints, near-constant velocity U-joints, or constant velocity U-joints. As to the first one, it offers the simplest and least complex models. Typical applications are to join the drive shaft and differential inside trucks and automobiles. They are also used in mobile equipment widely, farm machinery, and industrial machinery.
+
+As to the second group, the most common type of joint that produces a near-constant velocity consists of two back-to-back Cardan joints, with the second joint compensating for the speed variations of the first.
+
+Now let us see the third one: constant velocity U-joints. It is said that this kind of joints can function more smoothly and at higher speeds than the other two varieties because of their constant velocity characteristics. However, there is also many disadvantages. For example, they are more technical and expensive. Besides, they do not carry loads as heavy as non constant-velocity varieties.
+
+According to the above, we can see that the universal joint can be a very important mechanical part. It plays a very important role in the power transmission. Therefore, additionally it is rather necessary to learn something about it.
+
