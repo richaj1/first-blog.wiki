@@ -1,5 +1,5 @@
 When you have made a decision to drench surfaces to give additional protection aligned with use then it will extend the life of that part where it is applied.
-There are many methods and types of coatings such as sprayed coatings, cementation coatings, hot-dipped coatings, vapor deposition, vitreous enamel coatings, immersion coatings, ceramic coatings, anodic coatings, surface-conversion coatings, powder coatings etc.Visit to know more in details about different coating services here [Thermal spray India](http://plasmatronindia.com/thermal-spraying-processes/) and [Thermal spray India](http://plasmatronindia.com/thermal-spraying-processes/)
+There are many methods and types of coatings such as sprayed coatings, cementation coatings, hot-dipped coatings, vapor deposition, vitreous enamel coatings, immersion coatings, ceramic coatings, anodic coatings, surface-conversion coatings, powder coatings etc.Visit to know more in details about different coating services here [Thermal spray India](http://plasmatronindia.com/thermal-spraying-processes/) and [Plasma Ceramic Coating](http://plasmatronindia.com/thermal-spraying-processes/)
 
 Let’s see a brief review on the few coatings:
 
